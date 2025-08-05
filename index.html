@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sureka Colombage - Professional e-Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .section-fade {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .section-fade.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .nav-link {
+            position: relative;
+            overflow: hidden;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: -100%;
+            width: 100%;
+            height: 2px;
+            background: #667eea;
+            transition: left 0.3s ease;
+        }
+        .nav-link:hover::after {
+            left: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-800">Sureka Colombage</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 font-medium">Home</a>
+                    <a href="#projects" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 font-medium">Projects</a>
+                    <a href="#development" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 font-medium">Development</a>
+                    <a href="#reflections" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 font-medium">Reflections</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600 px-3 py-2 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#projects" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Projects</a>
+                <a href="#development" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Development</a>
+                <a href="#reflections" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Reflections</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between">
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <h1 class="text-4xl lg:text-6xl font-bold mb-4">Sinhala Arachchilage Sureka Sanjeewani Colombage</h1>
+                    <p class="text-xl mb-6">Master of Management Student | Legal & Real Estate Professional</p>
+                    <p class="text-lg mb-8 opacity-90">ICL Graduate Business School, Auckland, New Zealand</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300 text-center">
+                            <i class="fas fa-envelope mr-2"></i>Get In Touch
+                        </a>
+                        <a href="https://www.linkedin.com/in/Sinhala-arachchilage-sureka-sanjeewani-colombage-" target="_blank" class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300 text-center">
+                            <i class="fab fa-linkedin mr-2"></i>LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+  <div class="w-80 h-80 bg-white bg-opacity-20 rounded-full flex items-center justify-center backdrop-blur-sm">
+    <div class="w-72 h-72 bg-white bg-opacity-30 rounded-full flex items-center justify-center overflow-hidden">
+      <img src="image/Propic.jpeg" alt="Profile Photo" class="w-full h-full object-cover">
+    </div>
+  </div>
+</div>
+
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-fade">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">About Me</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Professional Background</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            I am a dedicated legal and administrative professional with over 12 years of experience in real estate, property law, and office management in Sri Lanka. I have worked with leading real estate and construction companies, gaining expertise in legal documentation, conveyancing, and client services. Currently studying in Auckland, New Zealand, I aim to contribute to legal and property operations with professionalism, compliance, and accuracy.
+                        </p>
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Career Aspiration</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            To build a successful professional pathway in New Zealand's legal and real estate sectors by combining international experience with management education.
+                        </p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Self-Evaluation</h3>
+                        <div class="mb-6">
+                            <h4 class="text-lg font-semibold mb-3 text-green-600">
+                                <i class="fas fa-check-circle mr-2"></i>Strengths
+                            </h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Legal and real estate experience</li>
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Documentation skills</li>
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Client communication</li>
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Time management</li>
+                                <li><i class="fas fa-star text-yellow-500 mr-2"></i>Adaptability</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold mb-3 text-blue-600">
+                                <i class="fas fa-arrow-up mr-2"></i>Development Areas
+                            </h4>
+                            <ul class="space-y-2 text-gray-600">
+                                <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i>Familiarity with NZ legal system</li>
+                                <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i>Digital tools proficiency</li>
+                                <li><i class="fas fa-arrow-right text-blue-500 mr-2"></i>Local networking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Work Section -->
+    <section id="projects" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-fade">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Project Work</h2>
+                <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-blue-100 p-3 rounded-full mr-4">
+                            <i class="fas fa-home text-blue-600 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-800">Legal Coordination Project</h3>
+                            <p class="text-gray-600">Homagama Pitipana Residential Land Sale Project</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-lg font-semibold mb-4 text-gray-800">Project Overview</h4>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Led comprehensive legal documentation for a major residential land development project in Sri Lanka, ensuring full compliance with local regulations and seamless property transfers for multiple stakeholders.
+                            </p>
+                            
+                            <h4 class="text-lg font-semibold mb-4 text-gray-800">Key Responsibilities</h4>
+                            <ul class="space-y-3 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span>Title verification and legal due diligence</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span>Deed preparation and documentation</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span>Coordination with surveyors and legal teams</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                                    <span>Client communication and progress updates</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-lg font-semibold mb-4 text-gray-800">Project Results</h4>
+                            <div class="bg-green-50 p-6 rounded-lg mb-6">
+                                <div class="flex items-center mb-4">
+                                    <i class="fas fa-trophy text-yellow-500 text-2xl mr-3"></i>
+                                    <span class="text-lg font-semibold text-gray-800">Outstanding Success</span>
+                                </div>
+                                <ul class="space-y-2 text-gray-700">
+                                    <li><strong>80+ plots</strong> documented and registered</li>
+                                    <li><strong>100% compliance</strong> achieved</li>
+                                    <li><strong>On-time delivery</strong> maintained</li>
+                                    <li><strong>Zero legal issues</strong> post-completion</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <h5 class="font-semibold text-blue-800 mb-2">Skills Demonstrated</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm">Legal Documentation</span>
+                                    <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm">Project Management</span>
+                                    <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm">Compliance</span>
+                                    <span class="bg-blue-200 text-blue-800 px-3 py-1 rounded-full text-sm">Team Coordination</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Development Section -->
+    <section id="development" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-fade">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Professional Development</h2>
+                
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Learning Goals -->
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-lg card-hover">
+                        <h3 class="text-2xl font-bold mb-6 text-gray-800">
+                            <i class="fas fa-target text-blue-600 mr-3"></i>Personal Learning Goals
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center p-4 bg-white rounded-lg shadow-sm">
+                                <i class="fas fa-users text-purple-600 text-xl mr-4"></i>
+                                <span class="text-gray-700 font-medium">Improve Leadership Skills</span>
+                            </div>
+                            <div class="flex items-center p-4 bg-white rounded-lg shadow-sm">
+                                <i class="fas fa-comments text-green-600 text-xl mr-4"></i>
+                                <span class="text-gray-700 font-medium">Enhance Communication</span>
+                            </div>
+                            <div class="flex items-center p-4 bg-white rounded-lg shadow-sm">
+                                <i class="fas fa-clock text-orange-600 text-xl mr-4"></i>
+                                <span class="text-gray-700 font-medium">Master Time Management</span>
+                            </div>
+                            <div class="flex items-center p-4 bg-white rounded-lg shadow-sm">
+                                <i class="fas fa-laptop text-blue-600 text-xl mr-4"></i>
+                                <span class="text-gray-700 font-medium">Digital Proficiency</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Career Goals -->
+                    <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-8 rounded-lg card-hover">
+                        <h3 class="text-2xl font-bold mb-6 text-gray-800">
+                            <i class="fas fa-rocket text-green-600 mr-3"></i>Career Goals
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="p-4 bg-white rounded-lg shadow-sm">
+                                <h4 class="font-semibold text-gray-800 mb-2">Short-term (1-2 years)</h4>
+                                <p class="text-gray-600">Secure a legal or real estate role in New Zealand</p>
+                            </div>
+                            <div class="p-4 bg-white rounded-lg shadow-sm">
+                                <h4 class="font-semibold text-gray-800 mb-2">Medium-term (3-5 years)</h4>
+                                <p class="text-gray-600">Earn NZ legal executive certification</p>
+                            </div>
+                            <div class="p-4 bg-white rounded-lg shadow-sm">
+                                <h4 class="font-semibold text-gray-800 mb-2">Long-term (5+ years)</h4>
+                                <p class="text-gray-600">Become a manager or start own consultancy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CV Section -->
+           <!-- CV Section -->
+<div class="mt-12 bg-gray-50 p-8 rounded-lg text-center">
+    <h3 class="text-2xl font-bold mb-4 text-gray-800">Professional CV</h3>
+    <p class="text-gray-600 mb-6">Download my New Zealand-style professional CV</p>
+    
+    <a href="docs/Sureka_Colombage_CV.pdf" download class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 inline-flex items-center">
+        <i class="fas fa-download mr-2"></i>Download CV (PDF)
+    </a>
+    
+    <p class="text-sm text-gray-500 mt-2">CV optimized for New Zealand job market</p>
+</div>
+
+    </section>
+
+    <!-- Reflective Learning Section -->
+    <section id="reflections" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-fade">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Reflective Learning</h2>
+                
+                <!-- Journal Posts -->
+                <div class="grid lg:grid-cols-2 gap-8 mb-12">
+                    <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-crown text-purple-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Leadership Styles</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Exploring transformational leadership and its application in legal and real estate environments...</p>
+                        <button onclick="openReflection('leadership')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-globe text-green-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Multicultural Communication</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Business communication strategies in diverse, multicultural work environments...</p>
+                        <button onclick="openReflection('communication')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-robot text-blue-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Digital Transformation</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Real estate digital transformation through PropTech and AI innovations...</p>
+                        <button onclick="openReflection('digital')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-balance-scale text-orange-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Ethics & Compliance</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Ethical considerations and compliance requirements in legal and real estate work...</p>
+                        <button onclick="openReflection('ethics')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-clock text-red-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Time Management</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">Lessons learned from balancing study and life while maintaining professional standards...</p>
+                        <button onclick="openReflection('time')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+
+                    <!-- Peer Feedback -->
+                    <div class="bg-gradient-to-br from-yellow-50 to-orange-50 p-6 rounded-lg shadow-lg card-hover">
+                        <div class="flex items-center mb-4">
+                            <i class="fas fa-users text-yellow-600 text-2xl mr-3"></i>
+                            <h3 class="text-xl font-bold text-gray-800">Peer Feedback Reflection</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">How group presentation feedback helped improve my public speaking confidence...</p>
+                        <button onclick="openReflection('feedback')" class="text-blue-600 hover:text-blue-800 font-medium">
+                            Read Full Reflection <i class="fas fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-fade">
+                <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Get In Touch</h2>
+                
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Information -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-gray-800">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Email</p>
+                                    <a href="mailto:surekasanjeewani83@gmail.com" class="text-blue-600 hover:text-blue-800">
+                                        surekasanjeewani83@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fab fa-linkedin text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">LinkedIn</p>
+                                    <a href="https://www.linkedin.com/in/Sinhala-arachchilage-sureka-sanjeewani-colombage-" target="_blank" class="text-blue-600 hover:text-blue-800">
+                                        Professional Profile
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-graduation-cap text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Institution</p>
+                                    <p class="text-gray-600">ICL Graduate Business School</p>
+                                    <p class="text-gray-600">Auckland, New Zealand</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-6 text-gray-800">Send a Message</h3>
+                        <form id="contactForm" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                                <select id="subject" name="subject" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                    <option value="">Select a subject</option>
+                                    <option value="collaboration">Professional Collaboration</option>
+                                    <option value="opportunity">Job Opportunity</option>
+                                    <option value="networking">Networking</option>
+                                    <option value="consultation">Consultation</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition duration-300">
+                                <i class="fas fa-paper-plane mr-2"></i>Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-xl font-bold mb-2">Sureka Colombage</h3>
+                <p class="text-gray-400 mb-4">Professional e-Portfolio | Assessment 3 - 8281 Business Professionalism</p>
+                <p class="text-gray-400 text-sm">ICL Graduate Business School, Auckland, New Zealand</p>
+                <div class="mt-4 flex justify-center space-x-6">
+                    <a href="mailto:surekasanjeewani83@gmail.com" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/Sinhala-arachchilage-sureka-sanjeewani-colombage-" target="_blank" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reflection Modal -->
+    <div id="reflectionModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-lg max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b">
+                <div class="flex justify-between items-center">
+                    <h3 id="modalTitle" class="text-2xl font-bold text-gray-800"></h3>
+                    <button onclick="closeReflection()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="modalContent" class="p-6">
+                <!-- Content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section-fade').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = formData.get('name');
+            const email = formData.get('email');
+            const subject = formData.get('subject');
+            const message = formData.get('message');
+            
+            // Show success message
+            alert(`Thank you, ${name}! Your message has been received. I'll get back to you at ${email} soon.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // CV Download function
+        function downloadCV() {
+            alert('CV download initiated! In a real implementation, this would download Sureka\'s professional CV optimized for the New Zealand job market.');
+        }
+
+        // Reflection modal functions
+        const reflections = {
+            leadership: {
+                title: "Leadership Styles & Transformational Leadership",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Reflection on Leadership Styles</h4>
+                        <p class="mb-4">Through my studies in the Business Professionalism course, I have gained valuable insights into different leadership styles and their applications in professional environments. Having worked in legal and real estate sectors for over 12 years, I have observed various leadership approaches and their effectiveness.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Transformational Leadership Application</h4>
+                        <p class="mb-4">I am particularly drawn to transformational leadership as it aligns with my career aspirations in New Zealand's legal and real estate sectors. This leadership style emphasizes:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Inspiring and motivating team members to exceed expectations</li>
+                            <li>Creating a vision for positive change and innovation</li>
+                            <li>Developing individual team members' potential</li>
+                            <li>Building strong relationships based on trust and respect</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Personal Application</h4>
+                        <p class="mb-4">In my future role in New Zealand's legal sector, I plan to apply transformational leadership by:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Mentoring junior staff and sharing my international experience</li>
+                            <li>Promoting innovation in legal documentation processes</li>
+                            <li>Building bridges between different cultural approaches to legal work</li>
+                            <li>Creating an inclusive environment that values diverse perspectives</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Learning Outcomes</h4>
+                        <p>This reflection has helped me understand that effective leadership is not just about managing tasks, but about inspiring people to achieve their best while contributing to organizational goals. As I transition into the New Zealand professional environment, I am committed to developing these transformational leadership qualities.</p>
+                    </div>
+                `
+            },
+            communication: {
+                title: "Business Communication in Multicultural Settings",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Multicultural Communication Challenges</h4>
+                        <p class="mb-4">Moving from Sri Lanka to New Zealand has provided me with firsthand experience of multicultural communication challenges. In my studies and professional interactions, I have encountered diverse communication styles, cultural norms, and business practices.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Key Learning Points</h4>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li><strong>Cultural Sensitivity:</strong> Understanding that direct communication styles vary across cultures</li>
+                            <li><strong>Active Listening:</strong> Paying attention to both verbal and non-verbal cues</li>
+                            <li><strong>Clarity and Simplicity:</strong> Using clear, jargon-free language when working with diverse teams</li>
+                            <li><strong>Patience and Empathy:</strong> Allowing time for understanding and clarification</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Professional Application</h4>
+                        <p class="mb-4">In the legal and real estate sectors, effective communication is crucial for:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Explaining complex legal concepts to clients from different backgrounds</li>
+                            <li>Collaborating with multicultural teams of lawyers, surveyors, and real estate agents</li>
+                            <li>Building trust with clients who may have different cultural expectations</li>
+                            <li>Ensuring compliance requirements are clearly understood by all stakeholders</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Personal Development</h4>
+                        <p>This experience has taught me that effective multicultural communication requires continuous learning, cultural awareness, and adaptability. I am committed to further developing these skills as I establish my career in New Zealand's diverse professional environment.</p>
+                    </div>
+                `
+            },
+            digital: {
+                title: "Real Estate Digital Transformation: PropTech & AI",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Digital Revolution in Real Estate</h4>
+                        <p class="mb-4">The real estate industry is undergoing significant digital transformation through Property Technology (PropTech) and Artificial Intelligence. Having worked in traditional real estate environments in Sri Lanka, I am fascinated by the technological advances reshaping the industry globally.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">PropTech Innovations</h4>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li><strong>Virtual Property Tours:</strong> 3D walkthroughs and VR experiences</li>
+                            <li><strong>Digital Documentation:</strong> Electronic signatures and cloud-based contract management</li>
+                            <li><strong>Automated Valuations:</strong> AI-powered property valuation models</li>
+                            <li><strong>Smart Building Technology:</strong> IoT integration for property management</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">AI Applications in Legal Real Estate Work</h4>
+                        <p class="mb-4">Artificial Intelligence is transforming legal aspects of real estate through:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Automated contract review and risk assessment</li>
+                            <li>Predictive analytics for property law compliance</li>
+                            <li>Intelligent document management systems</li>
+                            <li>Automated due diligence processes</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Professional Implications</h4>
+                        <p class="mb-4">As I transition into New Zealand's real estate and legal sectors, I recognize the importance of:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Staying updated with emerging technologies</li>
+                            <li>Developing digital literacy skills</li>
+                            <li>Understanding how technology can enhance rather than replace human expertise</li>
+                            <li>Maintaining ethical standards in an increasingly automated environment</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Future Outlook</h4>
+                        <p>The integration of technology in real estate and legal services presents both opportunities and challenges. I am committed to embracing these technological advances while maintaining the personal touch and professional expertise that clients value in legal and real estate transactions.</p>
+                    </div>
+                `
+            },
+            ethics: {
+                title: "Ethics & Compliance in Legal and Real Estate Work",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Ethical Foundation in Professional Practice</h4>
+                        <p class="mb-4">Throughout my 12+ years in legal and real estate work, I have learned that ethical conduct and compliance are not just regulatory requirements but the foundation of professional trust and long-term success. The transition to New Zealand's professional environment has reinforced the importance of understanding and adhering to local ethical standards.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Key Ethical Principles</h4>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li><strong>Integrity:</strong> Honest and transparent dealings with all stakeholders</li>
+                            <li><strong>Confidentiality:</strong> Protecting client information and maintaining privacy</li>
+                            <li><strong>Professional Competence:</strong> Maintaining current knowledge and skills</li>
+                            <li><strong>Conflict of Interest:</strong> Identifying and managing potential conflicts</li>
+                            <li><strong>Fair Dealing:</strong> Treating all parties equitably and respectfully</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Compliance Challenges</h4>
+                        <p class="mb-4">Working across different jurisdictions has highlighted various compliance challenges:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Understanding different regulatory frameworks</li>
+                            <li>Adapting to local professional standards</li>
+                            <li>Maintaining compliance during cross-border transactions</li>
+                            <li>Staying updated with changing regulations</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Real-World Application</h4>
+                        <p class="mb-4">In the Homagama Pitipana project, ethical considerations included:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Ensuring complete transparency in all documentation</li>
+                            <li>Maintaining confidentiality of client information</li>
+                            <li>Providing accurate and timely updates to all stakeholders</li>
+                            <li>Adhering to all legal requirements and deadlines</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Continuous Learning</h4>
+                        <p>Ethics and compliance are not static concepts but require continuous learning and adaptation. As I establish my career in New Zealand, I am committed to understanding local ethical standards, participating in professional development, and maintaining the highest standards of professional conduct.</p>
+                    </div>
+                `
+            },
+            time: {
+                title: "Time Management: Balancing Study and Professional Life",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">The Challenge of Balance</h4>
+                        <p class="mb-4">Pursuing a Master of Management while adapting to life in New Zealand has been one of the most challenging yet rewarding experiences of my professional journey. Balancing academic demands with personal adaptation and career development has taught me valuable lessons about time management and prioritization.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Time Management Strategies Learned</h4>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li><strong>Priority Matrix:</strong> Using urgent/important categorization for tasks</li>
+                            <li><strong>Time Blocking:</strong> Dedicating specific time slots for different activities</li>
+                            <li><strong>Goal Setting:</strong> Breaking large objectives into manageable milestones</li>
+                            <li><strong>Technology Tools:</strong> Utilizing digital calendars and task management apps</li>
+                            <li><strong>Regular Review:</strong> Weekly assessment of progress and adjustments</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Challenges Faced</h4>
+                        <p class="mb-4">Key challenges in managing time effectively included:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Adapting to a new educational system and cultural environment</li>
+                            <li>Managing multiple assignment deadlines simultaneously</li>
+                            <li>Maintaining work-life balance while pursuing academic excellence</li>
+                            <li>Dealing with unexpected disruptions and changing priorities</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Professional Applications</h4>
+                        <p class="mb-4">These time management skills directly apply to professional legal and real estate work:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Managing multiple client cases and deadlines</li>
+                            <li>Coordinating with various stakeholders (lawyers, surveyors, clients)</li>
+                            <li>Ensuring compliance deadlines are met consistently</li>
+                            <li>Balancing urgent client needs with long-term project planning</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Key Insights</h4>
+                        <p class="mb-4">Important lessons learned include:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>The importance of saying 'no' to non-essential commitments</li>
+                            <li>Building buffer time into schedules for unexpected issues</li>
+                            <li>The value of regular breaks and self-care for sustained productivity</li>
+                            <li>Flexibility and adaptability are as important as planning</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Future Application</h4>
+                        <p>These time management skills will be crucial as I establish my career in New Zealand's competitive legal and real estate markets. The ability to manage multiple priorities while maintaining quality and meeting deadlines will be essential for professional success.</p>
+                    </div>
+                `
+            },
+            feedback: {
+                title: "Peer Feedback Reflection: Building Presentation Confidence",
+                content: `
+                    <div class="prose max-w-none">
+                        <p class="text-gray-600 mb-4"><strong>Date:</strong> August 2025</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Group Presentation Experience</h4>
+                        <p class="mb-4">During our Business Professionalism course, I participated in a group presentation on "Cross-Cultural Communication in Professional Settings." This experience provided valuable insights into collaborative work and the importance of constructive peer feedback in professional development.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Initial Challenges</h4>
+                        <p class="mb-4">Before the presentation, I faced several challenges:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Nervousness about presenting in English as a second language</li>
+                            <li>Concerns about cultural differences in presentation styles</li>
+                            <li>Uncertainty about audience engagement techniques</li>
+                            <li>Lack of confidence in public speaking abilities</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Peer Feedback Received</h4>
+                        <p class="mb-4">My classmates provided constructive feedback that included:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li><strong>Strengths:</strong> Clear articulation of legal concepts, good use of real-world examples</li>
+                            <li><strong>Areas for improvement:</strong> Increase eye contact, use more gestures, speak slightly louder</li>
+                            <li><strong>Content feedback:</strong> Excellent research and organization, relevant case studies</li>
+                            <li><strong>Delivery suggestions:</strong> Slow down pace, pause for emphasis, engage audience with questions</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Implementation and Growth</h4>
+                        <p class="mb-4">Acting on this feedback, I made specific improvements:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Practiced maintaining eye contact with different sections of the audience</li>
+                            <li>Worked on voice projection and clear articulation</li>
+                            <li>Incorporated more interactive elements in subsequent presentations</li>
+                            <li>Developed confidence through regular practice and preparation</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Professional Impact</h4>
+                        <p class="mb-4">This experience has significant implications for my professional development:</p>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Enhanced ability to present legal concepts to clients</li>
+                            <li>Improved confidence in professional meetings and negotiations</li>
+                            <li>Better skills for training and mentoring junior staff</li>
+                            <li>Increased comfort with multicultural professional environments</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Ongoing Development</h4>
+                        <p>The peer feedback process taught me the value of seeking and acting on constructive criticism. I now actively seek feedback in all professional interactions and view it as an opportunity for continuous improvement. This mindset will be crucial as I establish my career in New Zealand's legal and real estate sectors.</p>
+                        
+                        <h4 class="text-lg font-semibold mb-3 text-gray-800">Key Takeaways</h4>
+                        <ul class="list-disc pl-6 mb-4 space-y-2">
+                            <li>Peer feedback is invaluable for professional growth</li>
+                            <li>Cultural differences can be strengths when properly leveraged</li>
+                            <li>Confidence builds through practice and positive reinforcement</li>
+                            <li>Effective communication is essential for professional success</li>
+                        </ul>
+                    </div>
+                `
+            }
+        };
+
+        function openReflection(type) {
+            const modal = document.getElementById('reflectionModal');
+            const title = document.getElementById('modalTitle');
+            const content = document.getElementById('modalContent');
+            
+            if (reflections[type]) {
+                title.textContent = reflections[type].title;
+                content.innerHTML = reflections[type].content;
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeReflection() {
+            const modal = document.getElementById('reflectionModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('reflectionModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeReflection();
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeReflection();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96a3f9ac505bb2ff',t:'MTc1NDM3MjU5MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
